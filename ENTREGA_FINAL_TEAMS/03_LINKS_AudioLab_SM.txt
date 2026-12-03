@@ -1,0 +1,28 @@
+SISTEMAS MULTIMÍDIA — UNIDADE 2
+Protótipo de Sistema Multimídia: ÁudioLab SM (Áudio Digital)
+
+Integrantes (em ordem alfabética):
+- Jonathas Oliveira — Matrícula: 01710785
+- Maverick Martins — Matrícula: 01705485
+
+======================================================================
+1. LINK DO SITE HOSPEDADO (PROTÓTIPO FUNCIONANDO ONLINE)
+======================================================================
+https://jonathasga.github.io/audiolab-sistema-multimidia/
+
+(Acesso direto alternativo: https://jonathasga.github.io/audiolab-sistema-multimidia/prototipo/index.html)
+
+======================================================================
+2. LINK DO DRIVE VIRTUAL / REPOSITÓRIO COM TODOS OS ARQUIVOS (SEM COMPACTAR)
+======================================================================
+Repositório completo (todos os arquivos separados — código-fonte, protótipo,
+mídias não editadas, mídias editadas, proposta, relatório e apresentação):
+https://github.com/jonathasga/audiolab-sistema-multimidia
+
+Estrutura disponível no link acima:
+- /prototipo/                    -> Sistema completo (HTML, CSS, JS e mídias)
+- /midias_entrega/nao_editado/   -> Todas as 6 mídias originais brutas
+- /midias_entrega/editado/       -> Todas as 6 mídias tratadas/finais
+- /relatorio_tecnico/            -> Relatório técnico (PDF e DOCX)
+- /apresentacao/                 -> Slides PowerPoint (PPTX) e roteiro
+- /proposta/                     -> Proposta inicial (PDF e DOCX)
